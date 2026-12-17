@@ -24,7 +24,7 @@
 
 ```bash
 python -m venv .venv
-.venv\Scripts\activate
+.venv\Scripts\Activate.ps1
 ```
 
 4. 라이브러리를 설치합니다.
